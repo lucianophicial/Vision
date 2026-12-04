@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contatore Regressivo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="timer-card" aria-labelledby="app-title">
+      <header class="card-header">
+        <div>
+          <p class="eyebrow">Timer</p>
+          <h1 id="app-title">Contatore Regressivo</h1>
+        </div>
+        <button
+          type="button"
+          id="sound-toggle"
+          class="icon-btn"
+          aria-pressed="true"
+          aria-label="Attiva o disattiva segnale acustico"
+          title="Segnale acustico attivo"
+        >
+          <span id="sound-label">Audio: ON</span>
+        </button>
+      </header>
+
+      <div class="display-wrapper">
+        <svg class="progress-ring" viewBox="0 0 220 220" aria-hidden="true">
+          <circle class="progress-ring__track" cx="110" cy="110" r="98" />
+          <circle id="progress-circle" class="progress-ring__fill" cx="110" cy="110" r="98" />
+        </svg>
+
+        <div class="display-content">
+          <div id="time-display" class="time-display" role="timer" aria-live="off">00:05:00</div>
+          <p id="status-text" class="status-text" aria-live="polite">Pronto per iniziare</p>
+        </div>
+      </div>
+
+      <div class="presets" aria-label="Durate rapide">
+        <button type="button" class="preset-btn" data-seconds="60">1 min</button>
+        <button type="button" class="preset-btn is-active" data-seconds="300">5 min</button>
+        <button type="button" class="preset-btn" data-seconds="600">10 min</button>
+        <button type="button" class="preset-btn" data-seconds="900">15 min</button>
+        <button type="button" class="preset-btn" data-seconds="1800">30 min</button>
+      </div>
+
+      <form id="custom-form" class="inputs-grid" novalidate>
+        <div class="input-group">
+          <label for="hours-input">Ore</label>
+          <input id="hours-input" type="number" min="0" max="99" value="0" inputmode="numeric" />
+        </div>
+        <div class="input-group">
+          <label for="minutes-input">Minuti</label>
+          <input id="minutes-input" type="number" min="0" max="59" value="5" inputmode="numeric" />
+        </div>
+        <div class="input-group">
+          <label for="seconds-input">Secondi</label>
+          <input id="seconds-input" type="number" min="0" max="59" value="0" inputmode="numeric" />
+        </div>
+      </form>
+
+      <div class="controls">
+        <button type="button" id="start-pause-btn" class="btn btn-primary">Avvia</button>
+        <button type="button" id="reset-btn" class="btn btn-secondary">Ripristina</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,13 +1,13 @@
 {
   "source": "WhatsApp Business (Waseller)",
-  "exported_at": "2026-12-05T08:08:35.242395+00:00",
+  "exported_at": "2026-12-05T14:14:37.822107+00:00",
   "batch_info": {
     "batch_size": 10,
-    "batches_completed": 7,
-    "range": "1-75",
-    "total_exported": 75,
-    "new_conversations_added": 43,
-    "next_batch_start_after": "Lilia Buga DANCEFIIT"
+    "batches_completed": 13,
+    "range": "1-132",
+    "total_exported": 132,
+    "new_conversations_added": 100,
+    "next_batch_start_after": "Sabrina Sacco Ssvp72"
   },
   "conversations": [
     {
@@ -4637,6 +4637,1953 @@
         }
       ],
       "index": 75
+    },
+    {
+      "contact_name": "Tania Samaakayko / Tetiana Lano",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "PRENOTATA PROVA"
+      ],
+      "message_count_loaded": 2,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "1:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "14:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        }
+      ],
+      "index": 76
+    },
+    {
+      "contact_name": "Marion Orand",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "11:01",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buongiorno\nSuper Marion\nGrazie per aver condiviso queste informazioni importanti\nIn base agli orari che ti ho mandato... Quando saresti più comoda per venire a fare la prima lezione per conoscerci?"
+        }
+      ],
+      "index": 77
+    },
+    {
+      "contact_name": "Kat Instagram",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:12",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 78
+    },
+    {
+      "contact_name": "Lorella Tebaldi",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:11",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 79
+    },
+    {
+      "contact_name": "Marcella Manara DANCEFIIT INSTA",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:11",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 80
+    },
+    {
+      "contact_name": "Sara Masala",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:08",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 81
+    },
+    {
+      "contact_name": "Alessandra Saccomani",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:07",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 82
+    },
+    {
+      "contact_name": "Isadora Berardinelli",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:04",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 83
+    },
+    {
+      "contact_name": "Anna Franly",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:04",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 84
+    },
+    {
+      "contact_name": "Mara Giacomazzi",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "Arbizzano",
+        "Bussolengo"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:02",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 85
+    },
+    {
+      "contact_name": "Emanuela Corsi",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA",
+        "ISCRITTA NEOS"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Oggi",
+          "time": "12:51",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Questo è il nostro gruppo ufficiale Dancefiit\nPer rimanere aggiornata in modo diretto sulle lezioni e restare in contatto da lì\n‎È molto importante che tu ci sia\n(PS: se sei nel gruppo “Info” esci pure!)\nhttps://chat.whatsapp.com/JphnSpxHDcXCYADLzz7KaK?mode=wwc\nClicca qui e ci vediamo di là"
+        }
+      ],
+      "index": 86
+    },
+    {
+      "contact_name": "Sara Perlini",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "+1"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "12:49",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Sticker]"
+        }
+      ],
+      "index": 87
+    },
+    {
+      "contact_name": "Luisa Marabini",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "12:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Sticker]"
+        }
+      ],
+      "index": 88
+    },
+    {
+      "contact_name": "Francesca Lodola",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "PRENOTATA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "09:02",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buongiorno Aria purtroppo questa sera non potro' esserci sono a casa con l'influenza!"
+        }
+      ],
+      "index": 89
+    },
+    {
+      "contact_name": "Valeria Pinaroli Vapina",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "domenica",
+          "time": "18:39",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Al momento non c’è l’ho e non sono sicura di riuscire ad averlo per venerdì"
+        }
+      ],
+      "index": 90
+    },
+    {
+      "contact_name": "Francesca Dall'ora",
+      "subtitle": "ultimo accesso oggi alle 14:31",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "domenica",
+          "time": "17:43",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Puoi scegliere di fare il Fidelity40 in tre rate da 183,34 € a zero interessi… Oppure se vuoi fare in soluzione unica puoi scegliere la tua canotta o T-shirt DANCEFIIT® in regalo!\nIl più conveniente è senza dubbio il Fidelity che permette di garantirti il posto nel tuo gruppo tutto l’anno con la massima flessibilità per riorganizzare anche eventuali lezioni che perdi nell’arco dell’anno…\nE in più ti regala la piattaforma DANCEFIIT® per ballare e allenarti un po’ anche da casa quando vuoi riprovare i passi…\nHai qualche domanda o sai già con quale vuoi iniziare?"
+        }
+      ],
+      "index": 91
+    },
+    {
+      "contact_name": "Alessandra Gasparini",
+      "subtitle": "Account business",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "domenica",
+          "time": "09:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Perfetto Aria grazie mille per tutto ci vediamo prestissimo\nBuona domenica anche a te"
+        }
+      ],
+      "index": 92
+    },
+    {
+      "contact_name": "Babi Fatamorgana",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 5,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "15:44",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Babi\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:44",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:45",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:45",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Babi.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:45",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 93
+    },
+    {
+      "contact_name": "Sonia Segura",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 5,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "15:39",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Sonia\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:39",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:39",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:39",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Sonia.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 94
+    },
+    {
+      "contact_name": "Nicoletta Pasini DANCEFIIT",
+      "subtitle": "ultimo accesso oggi alle 14:05",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 15,
+      "messages": [
+        {
+          "date": "16/01/2026",
+          "time": "12:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie"
+        },
+        {
+          "date": "16/01/2026",
+          "time": "12:23",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "A te..."
+        },
+        {
+          "date": "20/01/2026",
+          "time": "07:39",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Nicoletta ti ricordo la prova di ÐANCEFIIT di oggi"
+        },
+        {
+          "date": "20/01/2026",
+          "time": "07:54",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Va bene grazie"
+        },
+        {
+          "date": "21/01/2026",
+          "time": "08:30",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buongiorno Nicoletta come ti senti oggi? Un po rotta?"
+        },
+        {
+          "date": "21/01/2026",
+          "time": "09:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Questo messaggio è stato eliminato."
+        },
+        {
+          "date": "21/01/2026",
+          "time": "09:48",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tutto ok grazie. Purtroppo ho capito che con i miei problemi al ginocchio e alla caviglia, non posso farlo. Mi dispiace"
+        },
+        {
+          "date": "21/01/2026",
+          "time": "09:51",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Capisco Nicoletta.... mi spiace tantissimo...... se vuoi iniziare un percorso più leggero da casa ....ci siamo....scrivimi pure che ti aiutiamo...."
+        },
+        {
+          "date": "21/01/2026",
+          "time": "09:52",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie ma sono sicura che poi a casa non faccio niente."
+        },
+        {
+          "date": "21/01/2026",
+          "time": "09:54",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "21/01/2026",
+          "time": "09:54",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "25 kB"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:49",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Nicoletta sono Aria di DanceFiit®, come stai?\nAbbiamo ricevuto una tua nuova richiesta di informazioni ma al momento non abbiamo ancora avuto risposta..\nFammi sapere se sei ancora interessata gentilmente grazie"
+        },
+        {
+          "date": "lunedì",
+          "time": "23:12",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Sì mi piacerebbe provare a Bussolengo"
+        },
+        {
+          "date": "martedì",
+          "time": "22:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tu · Stato\n0:40 Video"
+        },
+        {
+          "date": "martedì",
+          "time": "22:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tu · Stato\n0:40 Video\nDance"
+        }
+      ],
+      "index": 95
+    },
+    {
+      "contact_name": "Samah Ben Romdha WhatsApp DANCEFIIT MOVIE",
+      "subtitle": "ultimo accesso oggi alle 11:20",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 18,
+      "messages": [
+        {
+          "date": "26/11/2026",
+          "time": "18:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "18:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "17:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "17:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "1:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "17:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "0:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "martedì",
+          "time": "18:21",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "19:04",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nGrandeee bellissimo feedback"
+        },
+        {
+          "date": "martedì",
+          "time": "19:05",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sono contenta per te e vedrai già nel 1º mese come ti sentirai più forte e sicura...."
+        },
+        {
+          "date": "martedì",
+          "time": "19:06",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Non vedo l'ora di conoscere anche tua sorella\nPuo venire a provare facendo il pagamento della lezione prova a 15 Euro, dobbiamo solo verificare la disponibilità quindi...."
+        },
+        {
+          "date": "martedì",
+          "time": "19:07",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Vuoi sentirla tu?\n...Per sapere quando sarebbe disponibile per venire la prima volta o vuoi dirle di scrivermi così le mando direttamente tutte le informazioni?"
+        },
+        {
+          "date": "martedì",
+          "time": "20:18",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tu\nNon vedo l'ora di conoscere anche tua sorella\nPuo venire a provare facendo il pagamento della lezione prova a 15 Euro, dobbiamo solo verificare la disponibilità quindi....\nPerfetto cmq le ho dato il tuo contatto e domani ti scrive nn vedo l ora di condividere questa cosa bella anche con lei invece un altra mia sorella ci sta pensando"
+        },
+        {
+          "date": "martedì",
+          "time": "20:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "20:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "20:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Meraviglia!!!"
+        },
+        {
+          "date": "martedì",
+          "time": "20:44",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "20:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buona serata"
+        }
+      ],
+      "index": 96
+    },
+    {
+      "contact_name": "Silvia Lonardi DANCEFIIT MOVIE",
+      "subtitle": "ultimo accesso oggi alle 14:07",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA ARBIZZANO"
+      ],
+      "message_count_loaded": 27,
+      "messages": [
+        {
+          "date": "25/09/2026",
+          "time": "09:03",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "A stasera"
+        },
+        {
+          "date": "25/09/2026",
+          "time": "09:03",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "25/09/2026",
+          "time": "09:06",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ottimo. Grazie"
+        },
+        {
+          "date": "28/10/2026",
+          "time": "06:46",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Questo messaggio è stato eliminato."
+        },
+        {
+          "date": "28/10/2026",
+          "time": "12:28",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Questo messaggio è stato eliminato."
+        },
+        {
+          "date": "martedì",
+          "time": "10:10",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao cara. Avrei una richiesta da farti. Questo venerdì ed il prossimo ho degli appuntamenti che non mi permettono di sapere a che ora finirò. Quindi se finisco ad un'ora decente riesco ad esserci all'appuntamento delle 18:30 altrimenti se finisco tardi riesco ad aggiungermi al corso dopo cioè quello delle 19:45?"
+        },
+        {
+          "date": "martedì",
+          "time": "10:11",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Fammi sapere se non ti creo troppo scompiglio"
+        },
+        {
+          "date": "martedì",
+          "time": "10:11",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie mille"
+        },
+        {
+          "date": "martedì",
+          "time": "10:11",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Silvia Lonardi"
+        },
+        {
+          "date": "martedì",
+          "time": "0:45",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "19:30",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "1:41",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "martedì",
+          "time": "19:32",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "19:32",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nFammi sapere Silvia che ne dici?"
+        },
+        {
+          "date": "martedì",
+          "time": "19:46",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Hai fatto bene a dirmelo perché Bussolengo non l'avevo preso in considerazione."
+        },
+        {
+          "date": "martedì",
+          "time": "19:47",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Allora adesso vedo se riesco a sapere a che ora finisce almeno indicativamente l'appuntamento del venerdì e poi mi regolo se riesco a venire ad Arbizzano oppure Bussolengo"
+        },
+        {
+          "date": "martedì",
+          "time": "19:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie mille"
+        },
+        {
+          "date": "martedì",
+          "time": "20:28",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Silvia Lonardi DANCEFIIT MOVIE\nAllora adesso vedo se riesco a sapere a che ora finisce almeno indicativamente l'appuntamento del venerdì e poi mi regolo se riesco a venire ad Arbizzano oppure Bussolengo\nTopppp"
+        },
+        {
+          "date": "martedì",
+          "time": "0:51",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "20:29",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "0:39",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "martedì",
+          "time": "20:30",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "20:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nPerfetto. Allora faccio come dici."
+        },
+        {
+          "date": "martedì",
+          "time": "20:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie mille"
+        },
+        {
+          "date": "martedì",
+          "time": "20:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sempre gentilissima"
+        },
+        {
+          "date": "martedì",
+          "time": "20:32",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "20:32",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 97
+    },
+    {
+      "contact_name": "Alberta Antolini Cocca",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 14,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "3:29",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "10:50",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "10:50",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "martedì",
+          "time": "0:53",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "10:51",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "10:52",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nGrazie Alberta per aver condiviso queste informazioni importanti\nIn base agli orari che ti ho mandato... Quando saresti più comoda per venire a fare la prima lezione per conoscerci?"
+        },
+        {
+          "date": "martedì",
+          "time": "10:57",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Intanto grazie per queste super info!!\nA me andrebbe PERFETTAMENTE il giovedì mattina ( se partirà) almeno ho i bimbi a scuola e posso godermela al 100%\nPer la prima prova ti faccio sapere in giornata perche erano interessate anche delle mie amiche\nSe posso,gli giro il tuo vocale cosi decidiamo insieme su quale puntare"
+        },
+        {
+          "date": "martedì",
+          "time": "1:37",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "19:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "19:26",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "martedì",
+          "time": "19:27",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Per la prova intanto verresti il martedì mattina ore 9 a borgo Trento?\nIn via Tonale...\nC'è parcheggio spuntini si paga 1 EUR ma c'è."
+        },
+        {
+          "date": "martedì",
+          "time": "19:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "19:28",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Lavoro"
+        },
+        {
+          "date": "martedì",
+          "time": "20:32",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Urca peccato... allora Alberta l'unica possibilità per venire a fare una prima lezione conosciutiva è solo il giovedì mattina d'arbizzano?"
+        }
+      ],
+      "index": 98
+    },
+    {
+      "contact_name": "Lisa Gorgoglione WhatsApp",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA"
+      ],
+      "message_count_loaded": 21,
+      "messages": [
+        {
+          "date": "20/11/2026",
+          "time": "13:42",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "https://maps.app.goo.gl/RL1k5HfZiJ7Yp3g56"
+        },
+        {
+          "date": "20/11/2026",
+          "time": "13:42",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "20/11/2026",
+          "time": "13:43",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ottimo,\ngrazie di avermi avvisata Lisa.\nTi confermo tutto ricevuto..\nCi vediamo oggi alle ore 18.30 ad Arbizzano e non vedo l'ora di conoscerti e divertirci insieme.."
+        },
+        {
+          "date": "20/11/2026",
+          "time": "18:05",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao, ti chiedo scusa so che è all'ultimo ma c'è stato un imprevisto, sarebbe un problema se io e la mia amica venissimo a fare la prova un altro giorno? tipo lunedì in borgo Trento? scusa davvero per l'inconveniente\nModificato17:55\nQuesto messaggio è stato eliminato."
+        },
+        {
+          "date": "23/11/2026",
+          "time": "13:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao! Allora sarebbe possibile venire oggi a fare la prova?"
+        },
+        {
+          "date": "24/11/2026",
+          "time": "12:58",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Lisa, non sono riuscita a risponderti prima...\nSe vi fa piacere, potete partecipare alla prima lezione questo venerdì 27 novembre alle ore 18.30 ad Arbizzano!\nDatemi conferma... Altrimenti ditemi voi per il prossimo lunedì 30 novembre"
+        },
+        {
+          "date": "24/11/2026",
+          "time": "12:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Fammi sapere grazie."
+        },
+        {
+          "date": "25/11/2026",
+          "time": "12:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao! Allora potremmo lunedì  in borgo Trento per le 19.30 va bene?"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "16:16",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Lisa buonasera, certo"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "16:17",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Vi ho spostata a lunedì 30 novembre alle 19:30 a Borgo Trento"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "16:17",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "In Via tonale 7"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "16:18",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buona serata"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "16:18",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "E a lunedì"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "18:05",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ottimo grazie, a lunedì!"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "1:13",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "18:07",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "18:07",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "18:07",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "18:12",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Aria scusami mi ero persa l'audio per strada! Arriviamo entrambe dal lavoro quindi facciamo il possibile per arrivare prima, a dopo!"
+        },
+        {
+          "date": "lunedì",
+          "time": "18:14",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciaoo.. super, a fra poco\nModificato18:13\nTranquilla"
+        },
+        {
+          "date": "martedì",
+          "time": "17:42",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Lisa\nCome stai?\nTi scrivo per ringraziarti ancora di essere venuta, è stato un piacere conoscerti!\nMi farebbe davvero piacere sapere come ti sei trovata durante la lezione ieri\nLa cosa più bella è che puoi davvero trasformare il tuo corpo divertendoti… migliorare il tuo benessere, la tua energia e restare in forma ballando!!!\nTi Mando tutte le informazioni per proseguire come ti accennavo ieri a voce..."
+        }
+      ],
+      "index": 99
+    },
+    {
+      "contact_name": "Marisa Coltri DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 21,
+      "messages": [
+        {
+          "date": "18/11/2026",
+          "time": "14:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "18/11/2026",
+          "time": "14:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "19/11/2026",
+          "time": "10:30",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Marisa  come stai?\nTi mando questo passaggio importante, per gestire le tue lezioni dall'*App DanceFiit®*\nScaricala sul tuo telefono da uno di questi link:\n*IPHONE – App Store*\napps.apple.com/it/app/dancefiit-tonica-e-femminile/id6807817520\n*ANDROID – Google Play*\nplay.google.com/store/apps/details?id=com.shaggyowl.corelife\nUna volta scaricata, segui questi semplici passaggi\nAccedi al tuo account che ti abbiamo già creato utilizzando *la stessa email che hai utilizzato per l’iscrizione/pagamento*. È importante perché così possiamo riconoscerti e abilitare correttamente il tuo accesso.\nLa tua password è:  Marisa1\nAppena entri, come PRIMA COSA vai nella sezione *“Multimedia”*\nTroverai un breve video che ti spiega passo passo *c… Leggi di più"
+        },
+        {
+          "date": "19/11/2026",
+          "time": "10:31",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "All’interno dell’App troverai inoltre *il tuo abbonamento/tessera già attivo*, così potrai gestire tutto in modo semplice e veloce\nE ci vediamo alla prossima lezione per allenarci scatenarci insieme!\nBuon recupero"
+        },
+        {
+          "date": "19/11/2026",
+          "time": "10:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "19/11/2026",
+          "time": "11:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao, grazie buona giornata"
+        },
+        {
+          "date": "19/11/2026",
+          "time": "11:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "22:02",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Aria non riesco a prenotarmi dall’App, mi dà solo Arbizzano e Bussolengo"
+        },
+        {
+          "date": "lunedì",
+          "time": "22:02",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Io giovedì alle 13:30 ci sono"
+        },
+        {
+          "date": "martedì",
+          "time": "17:04",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Mi confermi che posso venire giovedì?"
+        },
+        {
+          "date": "martedì",
+          "time": "17:12",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Marisa grazie di avermelo detto. Ho controllato e mancava da parte nostra di aprirti la possibilità di vedere.tutte le sedi."
+        },
+        {
+          "date": "martedì",
+          "time": "17:13",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ora è tutto a posto. Fammi sapere appena puoi dare un'occhiata."
+        },
+        {
+          "date": "martedì",
+          "time": "17:14",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie, ho controllato adesso c’è non posso prenotare perché l’abbonamento è scaduto, ma giovedì lo rifacciamo"
+        },
+        {
+          "date": "martedì",
+          "time": "2:14",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "17:18",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "0:20",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "martedì",
+          "time": "17:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "17:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nNon si può ma se non era chiaro non voglio essere troppo rigida... L'importante è che ora lo sai per le prossime volte."
+        },
+        {
+          "date": "martedì",
+          "time": "17:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "A giovedì"
+        },
+        {
+          "date": "martedì",
+          "time": "17:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "17:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 100
+    },
+    {
+      "contact_name": "Carmen Bresciani Operatrice Olistica Shiatsu",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA"
+      ],
+      "message_count_loaded": 8,
+      "messages": [
+        {
+          "date": "26/11/2026",
+          "time": "17:05",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Se hai qualsiasi domanda sono qui\nE per ottimizzare i tempi di tutte ti invio qui sotto il link per garantire il tuo posto alla lezione DanceFiit® ti chiedo di farlo prima possibile e confermare così il tuo posto (ci sono gli ultimissimi posti e abbiamo molte richieste, questo ci aiuta ad organizzare al meglio le presenze e raggiunto il numero massimo questo corso a breve verrà chiuso)\nFammi sapere quando lo fai se puoi inviami lo screenshot così verifichiamo subito che tutto sia andato in porto correttamente e ti confermo il posto\nE ci vediamo a lezione con tanto piacere non vedo l’ora!"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "17:05",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "PROVA DANCEFIIT\nbuy.stripe.com\nhttps://buy.stripe.com/4gM3cveZvgri3cn5ou4gg1e"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "17:05",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "18:23",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Inoltrato"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "18:42",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ottimo,\ngrazie di avermi avvisata Carmen.\nTi confermo tutto ricevuto..\nCi vediamo martedì 1 dicembre alle 13:30 a Bussolengo e non vedo l'ora di conoscerti e divertirci insieme.."
+        },
+        {
+          "date": "26/11/2026",
+          "time": "18:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "17:28",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Carmen\nTi scrivo per ringraziarti ancora di essere venuta, è stato un piacere conoscerti!\nMi farebbe davvero piacere sapere come ti sei trovata con noi durante la lezione\nLa cosa più bella è che puoi davvero trasformare il tuo corpo divertendoti… migliorare il tuo benessere, la tua energia e restare in forma ballando!!!\nVuoi che ti condivida tutte le informazioni per proseguire?"
+        },
+        {
+          "date": "martedì",
+          "time": "17:28",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 101
+    },
+    {
+      "contact_name": "Vesna Milanovic",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:01",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 102
+    },
+    {
+      "contact_name": "Claudia Dzuin",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 103
+    },
+    {
+      "contact_name": "Giulia Gulliver",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "09:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 104
+    },
+    {
+      "contact_name": "Magali Sudre",
+      "subtitle": "ultimo accesso oggi alle 14:51",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA BUSS"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "21:29",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Fatto!\nA domani"
+        }
+      ],
+      "index": 105
+    },
+    {
+      "contact_name": "Sara Maeai DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 106
+    },
+    {
+      "contact_name": "Maela Galaverni",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 107
+    },
+    {
+      "contact_name": "Samanta Ardielli Samy",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:39",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 108
+    },
+    {
+      "contact_name": "Annalisa Montolli",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:38",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 109
+    },
+    {
+      "contact_name": "Orietta Zampieri DANCEFIIT",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:37",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Quanto dura una lezione?"
+        }
+      ],
+      "index": 110
+    },
+    {
+      "contact_name": "Chiara Neje",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 111
+    },
+    {
+      "contact_name": "Ilo Piasecka",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:33",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 112
+    },
+    {
+      "contact_name": "Renè Musa",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:30",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 113
+    },
+    {
+      "contact_name": "Francesca Ingemi",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:28",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "clicca qui per info contatto\n1"
+        }
+      ],
+      "index": 114
+    },
+    {
+      "contact_name": "Aisha Carneiro",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 0,
+      "messages": [],
+      "index": 115
+    },
+    {
+      "contact_name": "Carmelina Bogoni",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:16",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 116
+    },
+    {
+      "contact_name": "Elisabetta Carli",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:16",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Buonasera, ho 40 anni e vado a correre 3/4 volte la settimana. Mi piace ballare ma ho fatto danza quando ero bambina. Mi interessa zona borgo Trento ma  dagli orari faccio un po’ fatica a partecipare"
+        }
+      ],
+      "index": 117
+    },
+    {
+      "contact_name": "Flora Giacomello",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:15",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 118
+    },
+    {
+      "contact_name": "Daniela Cubi",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:15",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 119
+    },
+    {
+      "contact_name": "Barbara Mengotti",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:14",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 120
+    },
+    {
+      "contact_name": "Federica Boli",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:08",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 121
+    },
+    {
+      "contact_name": "Silvia Benoni",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:02",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Aria, ho pensato credo che diventa troppo stancante. Rimandiamo a tempo più tranquilli. Grazie per tutto. Silvia"
+        }
+      ],
+      "index": 122
+    },
+    {
+      "contact_name": "Francesca Meneghello",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "18:46",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 123
+    },
+    {
+      "contact_name": "Carmen ÐANCEFIIT",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 0,
+      "messages": [],
+      "index": 124
+    },
+    {
+      "contact_name": "Maria Rosa DANCEFIIT",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "18:19",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Maria, avevi fatto una richiesta di informazioni ma non abbiamo avuto risposta.. Fammi sapere grazie.."
+        }
+      ],
+      "index": 125
+    },
+    {
+      "contact_name": "Stefania Tibaldi",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "18:05",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Stefania, avevi fatto una richiesta di informazioni ma non abbiamo avuto risposta.. Fammi sapere grazie.."
+        }
+      ],
+      "index": 126
+    },
+    {
+      "contact_name": "Katryn Instagram",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "17:42",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buona serata"
+        }
+      ],
+      "index": 127
+    },
+    {
+      "contact_name": "Flavia Beccherle",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [],
+      "message_count_loaded": 2,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "0:56",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "16:50",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        }
+      ],
+      "index": 128
+    },
+    {
+      "contact_name": "Amelia S",
+      "subtitle": "ultimo accesso oggi alle 14:26",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "24/11/2026",
+          "time": "14:03",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Stripe Checkout\nbuy.stripe.com\nCiao Amelia\nTi spiego solo una cosa importante… non avendo ancora completato la prenotazione tramite il link che ti avevo inviato, il tuo posto non risulta ancora confermato nella lista delle partecipanti.\nIn questo periodo stiamo ricevendo davvero tante richieste e, siccome le nostre lezioni sono a numero chiuso, dobbiamo dare priorità a chi completa l'iscrizione, così da garantire a tutte il proprio posto.\nPer questo ti consiglio di confermare già la tua prova per martedì prossimo, così eviti di rischiare di trovare il gruppo al completo!\nEcco il link per completare la prenotazione della tua prova di 15€\nhttps://buy.stripe.com/4gM3cveZvgri3cn5ou4gg1e\nAppena hai fatto, avvisami qui così verifico la disponibilità e ti confermo il tuo posticino per martedì!\nUn abbraccio grande e a prestissimo!"
+        }
+      ],
+      "index": 129
+    },
+    {
+      "contact_name": "Silvia Ronconi DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "24/11/2026",
+          "time": "13:35",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Aria, volevo sapere se l’abbonamento si rinnova in automatico perché in caso avrei bisogno di sospenderlo per dicembre e gennaio e riprendere a febbraio. Oppure non ricordo se ci sia la tessera con gli ingressi. Grazie mille e buona giornata, Silvia"
+        }
+      ],
+      "index": 130
+    },
+    {
+      "contact_name": "July Gallo",
+      "subtitle": "ultimo accesso oggi alle 14:56",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT",
+        "Borgo Trento"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "24/11/2026",
+          "time": "12:47",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Super July!\nPuoi fare la prima lezione al contributo di 15€, poi dopo la lezione ti spiegherò tutte le modalità per proseguire, prima vieni a provare così ci conosciamo e vedi come ti trovi…\nSe per caso vuoi portare anche un’amica fammi sapere\nPrenotazione obbligatoria per garantire la tua presenza...\nVuoi confermare il tuo posto per il prossimo lunedì 30 novembre alle 19.30 a Borgo Trento?"
+        }
+      ],
+      "index": 131
+    },
+    {
+      "contact_name": "Sabrina Sacco Ssvp72",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "PRENOTATA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "24/11/2026",
+          "time": "12:46",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "https://buy.stripe.com/4gM3cveZvgri3cn5ou4gg1e"
+        }
+      ],
+      "index": 132
     }
   ]
 }

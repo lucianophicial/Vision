@@ -1,11 +1,12 @@
 {
   "source": "WhatsApp Business (Waseller)",
-  "exported_at": "2026-12-05T00:31:11.866394+00:00",
+  "exported_at": "2026-12-05T00:52:05.358537+00:00",
   "batch_info": {
-    "batch_number": 1,
-    "range": "1-10",
-    "total_exported": 10,
-    "next_batch_start_after": "Martina Cecconello"
+    "batch_size": 10,
+    "batches_completed": 3,
+    "range": "1-32",
+    "total_exported": 32,
+    "next_batch_start_after": "Giorgia Pasetto DANCEFIIT MOVIE"
   },
   "conversations": [
     {
@@ -779,7 +780,7 @@
       "labels": [
         "ISCRITTA ARBIZZANO"
       ],
-      "message_count_loaded": 12,
+      "message_count_loaded": 14,
       "messages": [
         {
           "date": "01/10/2026",
@@ -804,10 +805,24 @@
         },
         {
           "date": "18/10/2026",
+          "time": "16:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Messaggio vocale]"
+        },
+        {
+          "date": "18/10/2026",
+          "time": "20:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Messaggio vocale]"
+        },
+        {
+          "date": "18/10/2026",
           "time": "20:29",
           "role": "user",
           "sender": "Contatto",
-          "content": "[Messaggio vocale]\n[Messaggio vocale 16:36]\n[Messaggio vocale 20:27]"
+          "content": "[Messaggio vocale]"
         },
         {
           "date": "18/10/2026",
@@ -977,6 +992,438 @@
           "role": "user",
           "sender": "Contatto",
           "content": "Ok perfetto  si trova parcheggio di solito o si fa fatica?"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "contact_name": "Laura Zanfretta",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "PRENOTATA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "17:56",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "contact_name": "Chiara Benedetti DANCEFIIT",
+      "subtitle": "ultimo accesso ieri alle 23:45",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "17:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Per lunedì se fai lezione ci sono anch’io. Alle 19,30 giusto? Ho guardato sulla app e non vedo ancora la disponibilità delle lezioni, ma l’addebito è andato giù stamattina quindi forse è ancora presto"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "contact_name": "PROVE DANCEFIIT✨🚀",
+      "subtitle": "Aria, ‎Aria, Luciano, Tu",
+      "chat_type": "group",
+      "labels": [],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "17:31",
+          "role": "assistant",
+          "sender": "‎Aria Bicego Privato",
+          "content": "*# PROVE DICEMBRE 2026 *\n*MARTEDÌ 01/12 h 09:00 – B. TRENTO (FLOW):*\nEnza Rita\n*MARTEDÌ 01/12 h 13:30 – BUSSOLENGO (FLOW):*\nCarmen Bresciani\nTania Samaakayko/Tetiana Lano\nCatia Zera\n*MERCOLEDÌ 02/12 h 18:30 – B. TRENTO (FLOW):*\n....................\n*MERCOLEDÌ 02/12 h 19:45 – ARBIZZANO (OPEN):*\n....................\n*GIOVEDÌ 03/12 h 09:45 – ARBIZZANO (FLOW):*\n..........\n*GIOVEDÌ 03/12 h 13:30 – B. TRENTO (OPEN):*\n*VENERDÌ 04/12 h 18:30 – ARBIZZANO (FLOW):*\nRosella Ugolini 18:30\n+Marina Guardini 18:30\nLuisa Zampieri\nBertani Alessia(Figlia Luisa)\n*VENERDÌ 04/12 h 19:35 – BUSSOLENGO (OPEN):*\nCristina Cordioli 19:35\nCristina Zoccatelli 19:35\n*VENERDÌ 04/12 h 19:45 – ARBIZZANO (POWER):*\n....................\n*SABATO 05/12 h… Leggi di più"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "contact_name": "Donatella Benetti DANCEFIIT MOVIE",
+      "subtitle": "ultimo accesso oggi alle 00:33",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA ARBIZZANO"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "17:30",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao cara stasera non saremo presenti né io ne Silvia! Ma settimana prossima faremo mercoledì e venerdì ad Arbizzano"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "contact_name": "DANCEFIIT®❤️‍🔥",
+      "subtitle": "+39 340 052 9153, Alessia, Anna, Antonella, Aria, Arianna, Barbara, Barbara, Barbara, Benedetta, Camilla, Caterina, Catia, Chiara, Chiara, Chiara, Chiara, Claudia, Consu, Cristina, Daniela, Daria, Deborah, Diana, Domenica, Donatella, Elena, Elena, Elena, Elena, Elena, Elena, Elena, Eleonora, Eleonora, Eleonora, Elisa, Elisa, Elisabetta, Elisabetta, Enrica, Erica, Erica, Esmeralda, Ester, Evelina, Federica, Fiorella, Francesca, Francesca, Gabriella, Gelsomina, Giada, Giorgia, Giorgia, Giorgia, Giorgia, Giulia, Giusy, Ida, Ilaria, Imma, Imma, Inga, Irene, Jennifer, Jessica, Jessica, Laura, Laura, Laura, Lilia, Lina, Lisa, Lucia, Magali, Manuela, Maria, Maria, Maria, Mariella, Marisa, Marisa, Marta, Marta, Martina, Michela, Michela, Mirella, Monica, Monica, Monica, Nadia, Nezzarena, Nica, Nicoletta, Nina, Oriana, Ornella, Paola, Paola, Rossella, Sabrina, Sabrina, Samah, Sara, Sara, Sara, Sara, Sara, Sharon, Silvana, silvia, Silvia, Silvia, Silvia, Silvia, Silvia, Silvia, Simona, Sofia, Sonia, Sonia, Stefania, Stefania, Stefania, Stefania, Teresa, Val, Valentina, Valentina, Valentina, Valeria, Valeria, Vanessa, Veronika, Ylana, ~ , ~ Dietista Valentina Melcarne, ~ Giusy, ~ Katia, ~ Manu, ~ Marica, ~ Paola, ~ Simo, ~ Sissi, ~ Tinuviel86, Tu",
+      "chat_type": "group",
+      "labels": [],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "17:28",
+          "role": "assistant",
+          "sender": "Aria Bicego Lavoro",
+          "content": "GIRLS, LEZIONE STRAORDINARIA 9 DICEMBRE CONFERMATA!\nMercoledì 9 dicembre\nBussolengo\nOre 13:30 con Aria\nVedo che siete già in 9 nel sondaggio!\nLa lezione è già stata inserita nella nostra App DanceFiit®, quindi vi chiedo gentilmente di accedere all'App e confermare il vostro posto direttamente lì!\nSe qualcun'altra vuole aggiungersi, abbiamo ancora qualche posto disponibile!\nForza Super Donne, non rinunciamo alla nostra dose settimanale di energia, tonificazione e divertimento!\nVi aspettiamo caricheeee! VAMOSSSSS!"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "contact_name": "Sara Santolini",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "2 selezionate"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "17:19",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "[Messaggio vocale 2:34]",
+          "status": "Letto"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "contact_name": "Elisabetta Barzon DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA NEOS"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "16:50",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "[Messaggio vocale 1:55]",
+          "status": "Letto"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "contact_name": "Budeanu Lilia",
+      "subtitle": "ultimo accesso ieri alle 22:12",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "11:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "contact_name": "Daniela Gangura",
+      "subtitle": "ultimo accesso ieri alle 22:19",
+      "chat_type": "individual",
+      "labels": [
+        "PRENOTATA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "11:39",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Figurati, buona giornata e a sabato..",
+          "status": "Letto"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "contact_name": "Sabrina Pigozzi",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "11:22",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "[Media o sticker]",
+          "status": "Consegnato"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "contact_name": "Elwira Pietrus",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 2,
+      "messages": [
+        {
+          "date": null,
+          "time": null,
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Resta dove tutto è reciproco"
+        },
+        {
+          "date": "Ieri",
+          "time": "11:20",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "[Media o sticker]",
+          "status": "Consegnato"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "contact_name": "Piera Sgaggio",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "2 selezionate"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "11:13",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "contact_name": "Alessandra Pavoni DANCEFIIT",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "11:12",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "[Media o sticker]",
+          "status": "Letto"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "contact_name": "Natascia Ferrari ÐANCEFIIT",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "11:08",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "[Media o sticker]",
+          "status": "Letto"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "contact_name": "Graziella Marogna ÐANCEFIIT",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "2 selezionate"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "11:07",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "[Media o sticker]",
+          "status": "Consegnato"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "contact_name": "Alina Bobutanu",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "11:03",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Super Alina!\nPuoi fare la prima lezione al contributo di 15€, poi dopo la lezione ti spiegherò tutte le modalità per proseguire, prima vieni a provare così ci conosciamo e vedi come ti trovi…\nSe per caso vuoi portare anche un’amica fammi sapere\nPrenotazione obbligatoria per garantire la tua presenza...\nVuoi confermare il tuo posto per venerdì 11 dicembre alle ore 19:35 a Bussolengo?",
+          "status": "Letto"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "contact_name": "Team Dancefiit",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "11:00",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "JSO\nbackup_04-12-2026_10 ：59 ：54.json\nJSON•69 MB",
+          "status": "Letto"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "contact_name": "Diana Artigas DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "2 selezionate"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "Ieri",
+          "time": "10:52",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Buongiorno Diana ok Grazie",
+          "status": "Consegnato"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "contact_name": "Elena Bertoletti DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "22:54",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tu · Stato\n0:53 Video"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "contact_name": "Jackeline Buti",
+      "subtitle": "ultimo accesso ieri alle 23:50",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "19:02",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Jackeline come stai?\nQuesto Venerdì ci sarò anche io a ezione DanceFiit a bussolengo...\nTi va di venire a fare lezione cosí ci conosciamo?",
+          "status": "Consegnato"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "contact_name": "Monica Gisell Cadete",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "19:01",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Monica come stai?\nQuesto Venerdì ci sarò anche io a ezione DanceFiit a bussolengo...\nTi va di venire cosí ci conosciamo?",
+          "status": "Letto"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "contact_name": "Giorgia Pasetto DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA BUSS"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "17:54",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "L'unica cosa su cui ho il dubbio...la marca da bollo la comprerò domani quindi la data non sarà antecedente a quella della fattura, sicuro che vada bene ?"
         }
       ]
     }

@@ -1,12 +1,13 @@
 {
   "source": "WhatsApp Business (Waseller)",
-  "exported_at": "2026-12-05T00:52:05.358537+00:00",
+  "exported_at": "2026-12-05T07:43:59.148277+00:00",
   "batch_info": {
     "batch_size": 10,
     "batches_completed": 3,
-    "range": "1-32",
-    "total_exported": 32,
-    "next_batch_start_after": "Giorgia Pasetto DANCEFIIT MOVIE"
+    "range": "1-37",
+    "total_exported": 37,
+    "new_conversations_added": 5,
+    "next_batch_start_after": "Elle Instagram Elledi1999"
   },
   "conversations": [
     {
@@ -1426,6 +1427,99 @@
           "content": "L'unica cosa su cui ho il dubbio...la marca da bollo la comprerò domani quindi la data non sarà antecedente a quella della fattura, sicuro che vada bene ?"
         }
       ]
+    },
+    {
+      "contact_name": "Maria Cepparulo DANCEFIIT MOVIE",
+      "subtitle": "ultimo accesso oggi alle 08:28",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA ARBIZZANO"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "17:50",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Sticker]"
+        }
+      ],
+      "index": 33
+    },
+    {
+      "contact_name": "Ylana Amica Diana Dancefiit",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "17:48",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Sticker]"
+        }
+      ],
+      "index": 34
+    },
+    {
+      "contact_name": "SUPER DONNE Premium Gruppo Riservato",
+      "subtitle": "Aria, Daniela, Dina, Elena, Laura, Nicoletta, ~ Ines Zuin, ~ Laura Bicelli, Tu",
+      "chat_type": "group",
+      "labels": [],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "17:00",
+          "role": "assistant",
+          "sender": "Aria Bicego Lavoro",
+          "content": "Confermo L’appuntamento per la live workout del mese:\nGiovedì 10 dicembre ore 17:00\nCosì avrete il tempo di organizzarmi ed esserci il più possibile per scambiarci anche gli auguri"
+        }
+      ],
+      "index": 35
+    },
+    {
+      "contact_name": "Deina Centomo DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "PRENOTATA PROVA"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "16:34",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Figurati Deina"
+        }
+      ],
+      "index": 36
+    },
+    {
+      "contact_name": "Elle Instagram Elledi1999",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "15:57",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 37
     }
   ]
 }

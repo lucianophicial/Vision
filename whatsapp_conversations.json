@@ -1,13 +1,13 @@
 {
   "source": "WhatsApp Business (Waseller)",
-  "exported_at": "2026-12-05T07:43:59.148277+00:00",
+  "exported_at": "2026-12-05T08:08:35.242395+00:00",
   "batch_info": {
     "batch_size": 10,
-    "batches_completed": 3,
-    "range": "1-37",
-    "total_exported": 37,
-    "new_conversations_added": 5,
-    "next_batch_start_after": "Elle Instagram Elledi1999"
+    "batches_completed": 7,
+    "range": "1-75",
+    "total_exported": 75,
+    "new_conversations_added": 43,
+    "next_batch_start_after": "Lilia Buga DANCEFIIT"
   },
   "conversations": [
     {
@@ -1520,6 +1520,3123 @@
         }
       ],
       "index": 37
+    },
+    {
+      "contact_name": "Alessia Corsi",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 7,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "11:42",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Alessia\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:42",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:42",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:42",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Alessia.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:42",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "13:26",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao! Ho 48 anni, vivo a San Michele e da 8 mesi non faccio più sport! In passato ho fatto danza, step, palestra e pilates!"
+        },
+        {
+          "date": "giovedì",
+          "time": "13:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Volevo sapere i costi e come funziona il tuo corso"
+        }
+      ],
+      "index": 38
+    },
+    {
+      "contact_name": "Rodica Raru",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 5,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "15:08",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Rodica\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:08",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:08",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:08",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Rodica.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "giovedì",
+          "time": "15:09",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 39
+    },
+    {
+      "contact_name": "Giorgia Brentegani",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 5,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "11:58",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Giorgia\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:59",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:59",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Giorgia.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 40
+    },
+    {
+      "contact_name": "Ciao Romina",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 5,
+      "messages": [
+        {
+          "date": null,
+          "time": "11:58",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "sono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": null,
+          "time": "11:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": null,
+          "time": "11:58",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": null,
+          "time": "11:58",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Romina.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": null,
+          "time": "11:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 41
+    },
+    {
+      "contact_name": "Ste Divina",
+      "subtitle": "online",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 17,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "10:20",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:21",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti ricordo solo una cosa importante: *DanceFiit® è un corso indipendente dalla palestra*, che ci ospita nella sua struttura.\nQuindi per prenotare la tua prima lezione, iscriversi o ricevere informazioni, dovrai fare riferimento direttamente a noi di DanceFiit® e non alla reception della palestra."
+        },
+        {
+          "date": "giovedì",
+          "time": "10:21",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ma in quale giorno e l'orario ti piacerebbe venire a fare una lezione?"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Si si\nSolo\nChe alcune non mi piacciono.\nQuesta si"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Mi mandi anche i prezzi di partecipazione corsi per favore"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:23",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Super Ste!\nPuoi fare la prima lezione al contributo di 15€, poi dopo la lezione ti spiegherò tutte le modalità per proseguire, prima vieni a provare così ci conosciamo e vedi come ti trovi…\nSe per caso vuoi portare anche un’amica fammi sapere\nPrenotazione obbligatoria per garantire la tua presenza...\nVuoi confermare il tuo posto?"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:24",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ho fatto confusione.\nIl lunedì non c é arbizzano.\nA San Michele dove siete?\nPuò essere venerdì arbizzano 16.30"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ti mando qui i nostri orari cosi li puoi consultare"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:27",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "In quale giorno e orari ti piacerebbe partecipare ad una nostra lezione a San Michele?"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:03",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Il lunedì alle 18 eventualmente\nMa dove?"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:35",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco qui Ste l'indirizzo della Palestra Neos di S. Michele Extra..."
+        },
+        {
+          "date": "giovedì",
+          "time": "11:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "https://maps.app.goo.gl/CA9vYzVxGtZHkX999"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:37",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Via Maiella 6\nVerona"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:40",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Vuoi confermare il tuo posto per lunedì 7 dicembre alle ore 18:00 a San Michele Extra?"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:51",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ti ringrazio questo però è un periodo piuttosto intenso. Vi contatto, appena riesco ad avere degli orari precisi. Grazie ancora"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:56",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Va bene Ste,\nFammi sapere appena ti senti pronta"
+        }
+      ],
+      "index": 42
+    },
+    {
+      "contact_name": "Caterina Cerniglia",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 5,
+      "messages": [
+        {
+          "date": "giovedì",
+          "time": "11:46",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Caterina\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:47",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:47",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Caterina.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 43
+    },
+    {
+      "contact_name": "Letizia",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [],
+      "message_count_loaded": 13,
+      "messages": [
+        {
+          "date": "01/10/2026",
+          "time": "13:23",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "questo."
+        },
+        {
+          "date": "01/10/2026",
+          "time": "13:23",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ok sta per scadere aspetto che carica il nuovo"
+        },
+        {
+          "date": "01/10/2026",
+          "time": "13:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "230 kB"
+        },
+        {
+          "date": "01/10/2026",
+          "time": "13:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "fatto"
+        },
+        {
+          "date": "01/10/2026",
+          "time": "13:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie"
+        },
+        {
+          "date": "01/10/2026",
+          "time": "13:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Fatto"
+        },
+        {
+          "date": "01/10/2026",
+          "time": "13:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Hai bisogno di altro?"
+        },
+        {
+          "date": "01/10/2026",
+          "time": "13:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "No fatto tutto\nGrazie mille"
+        },
+        {
+          "date": "01/10/2026",
+          "time": "13:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ok .. figurati.."
+        },
+        {
+          "date": "26/11/2026",
+          "time": "17:52",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "09:23",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Hai eliminato questo messaggio."
+        },
+        {
+          "date": "giovedì",
+          "time": "09:24",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buongiorno Letizia, questa è la prima ricevuta delle prestazioni occasionali di tre che ti invierò entro oggi o domani."
+        },
+        {
+          "date": "giovedì",
+          "time": "11:33",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Inoltrato\nPDF\nCamScanner 03-12-26 11.22.pdf\n1 pagina•PDF•617 kB\nCamScanner 03-12-26 11.22.pdf"
+        }
+      ],
+      "index": 44
+    },
+    {
+      "contact_name": "Dini Fernando DANCEFIIT MOVIE",
+      "subtitle": "ultimo accesso ieri alle 20:40",
+      "chat_type": "individual",
+      "labels": [
+        "PRENOTATA PROVA"
+      ],
+      "message_count_loaded": 10,
+      "messages": [
+        {
+          "date": "02/11/2026",
+          "time": "11:41",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "02/11/2026",
+          "time": "12:50",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Mi chiamo Dini\nHo 40 anni\nSto andando palestra in tre giorni alla settimana\nAbito santa Lucia"
+        },
+        {
+          "date": "martedì",
+          "time": "12:30",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Perfetto Dini, grazie delle informazioni preziose per conoscerti meglio... Noi con DanceFiit® ci tonifichiamo ci rassodiamo ballando con tanto divertimento... e femminilità!!\nCome sede e giorni in base agli orari che ti ho inviato, quale lezione è meglio per la tua prima lezione?\nModificato13:28\nTu · Stato\n0:34 Video\nVoglio cominciare anche io"
+        },
+        {
+          "date": "martedì",
+          "time": "12:49",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Il sedé di Borgo Trento\nAvete un posto?"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:00",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Super Dini!\nPuoi fare la prima lezione al contributo di 15€, poi dopo la lezione ti spiegherò tutte le modalità per proseguire, prima vieni a provare così ci conosciamo e vedi come ti trovi…\nSe per caso vuoi portare anche un’amica fammi sapere\nPrenotazione obbligatoria per garantire la tua presenza...\nVuoi confermare il tuo posto per lunedì 07 diccembre alle ore 18:15 a Borgo Trento?"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sì confermo"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:30",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Super\nTi ho segnata per lunedì 07 dicembre alle ore 18:15 a Borgo Trento Dini!\nPorta scarpe da ginnastica pulite, abbigliamento comodo come piace a te… acqua + un asciugamano piccolo(se vuoi) …e tanta voglia di divertirti e scatenarti"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:30",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Se hai qualsiasi domanda sono qui\nE per ottimizzare i tempi di tutte ti invio qui sotto il link per garantire il tuo posto alla lezione DanceFiit® ti chiedo di farlo prima possibile e confermare così il tuo posto (ci sono gli ultimissimi posti e abbiamo molte richieste, questo ci aiuta ad organizzare al meglio le presenze e raggiunto il numero massimo questo corso a breve verrà chiuso)\nFammi sapere quando lo fai se puoi inviami lo screenshot così verifichiamo subito che tutto sia andato in porto correttamente e ti confermo il posto\nE ci vediamo a lezione con tanto piacere non vedo l’ora!"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:30",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "PROVA DANCEFIIT\nbuy.stripe.com\nhttps://buy.stripe.com/4gM3cveZvgri3cn5ou4gg1e"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:30",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 45
+    },
+    {
+      "contact_name": "Francesca Savoia",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 5,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:12",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Francesca\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "martedì",
+          "time": "10:12",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:29",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Francesca\nEcco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:29",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Francesca.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "giovedì",
+          "time": "11:30",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 46
+    },
+    {
+      "contact_name": "Maria Rosaria Cotticelli",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA"
+      ],
+      "message_count_loaded": 18,
+      "messages": [
+        {
+          "date": "24/11/2026",
+          "time": "18:28",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "24/11/2026",
+          "time": "18:28",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "1:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "11:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "1:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "martedì",
+          "time": "11:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "12:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "martedì",
+          "time": "12:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "1:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tu"
+        },
+        {
+          "date": "martedì",
+          "time": "18:41",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Aria, scusa se ti rispondo solo adesso… Grazie mille del messaggio, anche noi siamo entusiaste del corso, del gruppo e di tutto quel che ruota attorno, persone e divertimento compresi Ahahahah figurati, non preoccuparti affatto… Rossella è più “social” rispetto a me, ma la prossima volta non mancherà il mio cuoricino"
+        },
+        {
+          "date": "martedì",
+          "time": "1:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tu"
+        },
+        {
+          "date": "martedì",
+          "time": "18:42",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Guarda, credo che ci iscriveremo sicuramente e domani parlo con Rossella per definire tutto al meglio e decidere anche con le prossime date di dicembre. Intanto ti lascio una buonissima serata e ci sentiamo quanto prima"
+        },
+        {
+          "date": "martedì",
+          "time": "18:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "19:08",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "2"
+        },
+        {
+          "date": "martedì",
+          "time": "19:08",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "giovedì",
+          "time": "08:48",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buondì Aria, so che Rossella ti ha già chiesto tutte le info e definito il tutto per la nostra iscrizione… In giornata effettuerò il bonifico Ti lascio una buonissima e gelida giornata … A presto!!"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buongiorno Maria Rosaria,\nva bene aspetto tue"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Anche a buonagiornata"
+        }
+      ],
+      "index": 47
+    },
+    {
+      "contact_name": "Sonia Pagani",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 8,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:01",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Sonia.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "martedì",
+          "time": "10:01",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "10:08",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao faccio pilates reformer due volte a settimana. La zona di interesse è San Michele , in che via ?"
+        },
+        {
+          "date": "martedì",
+          "time": "10:08",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "49 anni"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:26",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Street View per Palestra Neos · Google Maps\nVia Maiella, 6, 37132 Verona VR\nmaps.app.goo.gl\nCerto Sonia, con piacere!\nEcco qui l'indirizzo della nostra sede DanceFiit® di *San Michele Extra*\n*Palestra NEOS Fitness*\nVia Maiella 4, Verona\n*Posizione Google Maps:*\nhttps://maps.app.goo.gl/CA9vYzVxGtZHkX999\nTi ricordo solo una cosa importante: *DanceFiit® è un corso indipendente dalla palestra NEOS*, che ci ospita nella sua struttura.\nQuindi per prenotare la tua prima lezione, iscriversi o ricevere informazioni, dovrai fare riferimento direttamente a noi di DanceFiit® e non alla reception della palestra."
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:27",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Grazie delle informazioni preziose per conoscerti meglio... Noi con DanceFiit® ci tonifichiamo ci rassodiamo ballando con tanto divertimento... e femminilità!!\nTi andrebbe bene venire a fare la tua prima lezione per conoscerci e provare l'energia di DanceFiit® questo sabato  alle ore 11:10 a S. Michele Extra?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "21:15",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Questo sabato non riesco , facciamo uno dei prossimi?"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:37",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Certo Sonia, figurati, nessun problema!\nPossiamo organizzarci tranquillamente per uno dei prossimi sabati, così vieni a conoscerci e a vivere la tua prima esperienza DanceFiit® con noi!\nTi propongo queste due possibilità:\nSABATO 12/12 alle 11:10 – S. Michele Extra\nSABATO 19/12 alle 11:10 – S. Michele Extra\nQuale delle due date ti sarebbe più comoda Sonia? Così verifichiamo la disponibilità e organizziamo la tua prima lezione di prova!"
+        }
+      ],
+      "index": 48
+    },
+    {
+      "contact_name": "Mirella Fisichella",
+      "subtitle": "online",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 8,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:56",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:56",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Mirella.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:56",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:57",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Salve adesso sono impossibilitata a rispondere trovo del tempo da domani per leggere tutto e vi contatterò grazie mille buona serata"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:16",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Mirella, come stai?\nti scrivo solo per sapere se sei riuscita a leggere il mio messaggio e vedere le info su DanceFiit®\nMi farebbe piacere capire se può essere il momento giusto per te e consigliarti la sede/orario più comodo in base alle tue esigenze.\nQuando riesci, rispondimi pure che ti aiuto io a capire la soluzione migliore\nGrazie."
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:20",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Salve ho letto il vostro messaggio ma per questo mese per motivi di lavoro mi è impossibile richiedere una prova ma da gennaio proverò ma nel frattempo è possibile avere informazioni sui costi più che le sedi dove si svolge il corso grazie"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:32",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Certo Mirella, ti rispondo subito\nAbbiamo diverse formule, quindi il costo dipende dal tipo di pacchetto che scegli e da come desideri frequentare DanceFiit®.\nPer esempio, con la tessera da 10 ingressi la singola lezione rimane a 15€, mentre con i pacchetti mensili, trimestrali o annuali hai soluzioni sempre più convenienti\nDipende anche se vorrai frequentare 1 o 2 volte a settimana e da quale percorso si adatta meglio alle tue esigenze.\nPer questo il mio consiglio è di venire prima a provare così dopo la lezione, ci prendiamo un attimo per vedere insieme la formula più adatta a te"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:32",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "E se ti va nel frattempo di restare aggiornata su tutte le novità, ti invito a restare in contatto anche dal mio profilo personale Instagram...\nTi basta cliccare qui sul link instagram.com/ariabicego\nVieni a sbirciare, troverai anche un po’ di foto/video nostri!"
+        }
+      ],
+      "index": 49
+    },
+    {
+      "contact_name": "Lorena Lola Margo",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 9,
+      "messages": [
+        {
+          "date": "19/11/2026",
+          "time": "17:23",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Lorena.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "19/11/2026",
+          "time": "17:23",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "domenica",
+          "time": "20:57",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Tu · Stato\nwww.dancefiit.com !!!\nSiii questi corsi a che ora li fate e dove per favore! Grazie Lorena"
+        },
+        {
+          "date": "lunedì",
+          "time": "15:25",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Perfetto Lorena, Noi con DanceFiit® ci tonifichiamo ci rassodiamo ballando con tanto divertimento... e femminilità!!\nGuardando le informazioni che ti invio qui sotto, qual'è la sede, il giorno e l'orario a te più comodo nel quale saresti disponibile per venire a fare una lezione?"
+        },
+        {
+          "date": "lunedì",
+          "time": "15:26",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "12:57",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tu · Stato\n0:40 Video\nDance"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:02",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Lorena, guardando le informazioni che ti ho inviato, qual'è la sede, il giorno e l'orario a te più comodo nel quale saresti disponibile per venire a fare una lezione?"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:24",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao , buon giorno …Bussolengo è a soli 50 km da Brenzone … se doveste mai aprire qualcosa ad Affi  tenetemi aggiornata"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:30",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Mi dispiace che al momento tu non riesca ad organizzarti, ma ci tengo davvero a restare in contatto con te\nNel frattempo, se ti fa piacere restare aggiornata su tutte le novità DanceFiit®, nuovi corsi, orari, eventi e contenuti, ti invito a seguirmi anche sul mio profilo personale Instagram.\nTi basta cliccare qui  instagram.com/ariabicego\nVieni a sbirciare, troverai anche foto, video, momenti delle lezioni e tanta energia nostra\nCosì appena parte qualcosa di più comodo per te, rimani aggiornata subito!"
+        }
+      ],
+      "index": 50
+    },
+    {
+      "contact_name": "Resi Perin",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT",
+        "San Michele Extra"
+      ],
+      "message_count_loaded": 9,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:02",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Resi\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "martedì",
+          "time": "10:02",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "10:02",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "martedì",
+          "time": "10:02",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Resi.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "martedì",
+          "time": "10:03",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "13:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao. Ho 56 anni\nSono di san Martino buon albergo\nNon sono sedentaria ma nemmeno una sportiva"
+        },
+        {
+          "date": "martedì",
+          "time": "13:41",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Lunedì alle 18 c'è posto?"
+        },
+        {
+          "date": "martedì",
+          "time": "13:41",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Quanto costa la prima lezione?"
+        },
+        {
+          "date": "giovedì",
+          "time": "10:04",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Super Resi!\nGrazie per le informazioni.\nPuoi fare la prima lezione al contributo di 15€, poi dopo la lezione ti spiegherò tutte le modalità per proseguire, prima vieni a provare così ci conosciamo e vedi come ti trovi…\nSe per caso vuoi portare anche un’amica fammi sapere\nPrenotazione obbligatoria per garantire la tua presenza...\nVuoi confermare il tuo posto per lunedì 07 diccembrer alle ore 18:00 a San Michele Extra?"
+        }
+      ],
+      "index": 51
+    },
+    {
+      "contact_name": "Sofia FInezzo DANCEFIIT",
+      "subtitle": "ultimo accesso oggi alle 05:10",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA ARBIZZANO",
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 23,
+      "messages": [
+        {
+          "date": "06/11/2026",
+          "time": "21:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "11:07",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Transcrever\nCiao Sofia buongiorno.\nQuando puoi ci serve il tuo iban per procedere con il pagamento e ti confermo corretto il conteggio delle 11 ore di lezione da settembre fino a fine novembre\nModificato10:57\nCiao Luciano, sì ora vi rispondo sul gruppo, grazie"
+        },
+        {
+          "date": "mercoledì",
+          "time": "12:42",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Sofia sono Luciano, mi puoi mandare gentilmente il tuo indirizzo qui...Mi serve per la ricevuta."
+        },
+        {
+          "date": "mercoledì",
+          "time": "12:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Così ve la preparo già compilata."
+        },
+        {
+          "date": "mercoledì",
+          "time": "12:45",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sì d’accordo, il mio di residenza è via Luigi Galvani 29, 37138 Verona"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:18",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie.."
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "PDF\nRicevuta prestazione occasionale n. 1 - Sofia Finezzo - 02-12-2025.pdf\n1 pagina•PDF•48 kB"
+        },
+        {
+          "date": "mercoledì",
+          "time": "1:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nCiao Luciano, sì penso tutto chiaro, per quando ne avresti bisogno?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "La prossima settimana andrebbe bene?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:48",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Prima lo fai meglio é perché vogliamo pagarvi.\nRiesci per domani?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:49",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ci basta la foto con marca da bollo per procedere al pagamento\nModificato13:48\nPurtroppo no perché sono via fino a giovedì, poi venerdì vado a danza quindi potrei solo sabato"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:49",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ok allora Sabato grazie"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:49",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ok grazie"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:49",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "A te"
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sofia devo rimandarti il pdf perchè ha la data errata quindi non tenere in considerazione il primo che ti ho inviato"
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:41",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ecco qui sotto Sofia il pdf corretto!"
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:42",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Hai eliminato questo messaggio."
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao! Va bene grazie!"
+        },
+        {
+          "date": "giovedì",
+          "time": "09:54",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Hai eliminato questo messaggio."
+        },
+        {
+          "date": "giovedì",
+          "time": "09:57",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "PDF\nRicevuta prestazione occasionale n. 1 - Sofia Finezzo - 03-12-2026.pdf\n1 pagina•PDF•48 kB\nCiao Sofia ti condiviso questo pdf per la ricevuta di prestazione occasionale\nModificato09:55\nQuesto è il file corretto"
+        },
+        {
+          "date": "giovedì",
+          "time": "09:57",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Appena lo fai fammi sapere grazie"
+        }
+      ],
+      "index": 52
+    },
+    {
+      "contact_name": "Enza Rita",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "PRENOTATA PROVA"
+      ],
+      "message_count_loaded": 12,
+      "messages": [
+        {
+          "date": "26/11/2026",
+          "time": "18:32",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Enza, come stai?\nti scrivo solo per sapere se sei riuscita a leggere il mio messaggio e vedere le info su DanceFiit®\nMi farebbe piacere capire se può essere il momento giusto per te e consigliarti la sede/orario più comodo in base alle tue esigenze.\nQuando riesci, rispondimi pure che ti aiuto io a capire la soluzione migliore\nGrazie."
+        },
+        {
+          "date": "26/11/2026",
+          "time": "18:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao , io sono libera il martedì e il giovedì mattina ."
+        },
+        {
+          "date": "26/11/2026",
+          "time": "19:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Io sono di Verona ed abito a borgo Roma ."
+        },
+        {
+          "date": "27/11/2026",
+          "time": "13:27",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Enza, perfetto!\nAllora abbiamo la possibilità per te, proprio nella mattina in cui sei libera!\n*MARTEDÌ alle 9:00 – Borgo Trento*, in Via Tonale 7.\nEntrambe sono lezioni *DanceFiit® Flow*, il livello che consiglio per iniziare, perché permette di prendere confidenza con i movimenti e allenarsi gradualmente, sempre con tanta musica, divertimento e femminilità!\nLa prima lezione ha un valore di *15€* e si svolge su prenotazione, perché i nostri gruppi sono a numero chiuso.\nVuoi confermare il tuo posto Martedì 01 dicembre alle 9:00 a Borgo Trento per venire a fare la tua prima lezione con noi?"
+        },
+        {
+          "date": "27/11/2026",
+          "time": "14:02",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sì .confermo martedì alle 9 . C’è parcheggio ?"
+        },
+        {
+          "date": "27/11/2026",
+          "time": "14:10",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Super\nTi ho segnata per martedì 01 dicembre alle 9:00 a Borgo Trento Enza!\n'Il parcheggio è a pagamento davanti alla sede!\nPorta scarpe da ginnastica pulite, abbigliamento comodo come piace a te… acqua + un asciugamano piccolo(se vuoi) …e tanta voglia di divertirti e scatenarti"
+        },
+        {
+          "date": "27/11/2026",
+          "time": "14:10",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Se hai qualsiasi domanda sono qui\nE per ottimizzare i tempi di tutte ti invio qui sotto il link per garantire il tuo posto alla lezione DanceFiit® ti chiedo di farlo prima possibile e confermare così il tuo posto (ci sono gli ultimissimi posti e abbiamo molte richieste, questo ci aiuta ad organizzare al meglio le presenze e raggiunto il numero massimo questo corso a breve verrà chiuso)\nFammi sapere quando lo fai se puoi inviami lo screenshot così verifichiamo subito che tutto sia andato in porto correttamente e ti confermo il posto\nE ci vediamo a lezione con tanto piacere non vedo l’ora!"
+        },
+        {
+          "date": "27/11/2026",
+          "time": "14:10",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "PROVA DANCEFIIT\nbuy.stripe.com\nhttps://buy.stripe.com/4gM3cveZvgri3cn5ou4gg1e"
+        },
+        {
+          "date": "27/11/2026",
+          "time": "14:10",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "07:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao scusa , per un imprevisto non riesco a venire alle 9 .\nCi potrebbe essere posto verso le 11?\nGrazie"
+        },
+        {
+          "date": "giovedì",
+          "time": "09:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao , c’è posto dopo le 11 il martedì o il giovedì ?"
+        },
+        {
+          "date": "giovedì",
+          "time": "09:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie"
+        }
+      ],
+      "index": 53
+    },
+    {
+      "contact_name": "Catia Zera",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA BUSS"
+      ],
+      "message_count_loaded": 12,
+      "messages": [
+        {
+          "date": "mercoledì",
+          "time": "16:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "19:20",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tu · Stato\n0:20 Video"
+        },
+        {
+          "date": "mercoledì",
+          "time": "0:57",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:19",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:21",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Transcrever\nDANCEFIIT®\nInvito alla chat di gruppo\nhttps://chat.whatsapp.com/JphnSpxHDcXCYADLzz7KaK?mode=wwc\nSuper Catia\nSono molto contenta di averti con noi!\nQuesto è il nostro gruppo ufficiale Dancefiit\nPer rimanere aggiornata in modo diretto sulle lezioni e restare in contatto da lì\n‎È molto importante che tu ci sia\n(PS: se sei nel gruppo “Info” esci pure!)\nhttps://chat.whatsapp.com/JphnSpxHDcXCYADLzz7KaK?mode=wwc\nClicca qui e ci vediamo di là"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Visualizza gruppo\nPoi fammi sapere quando fai il resto così Verifichiamo e aggiungo l'abbonamento nel tuo account nell'app. Poi ti mando tutto tranquilla..."
+        },
+        {
+          "date": "mercoledì",
+          "time": "21:29",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "21:29",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Fatto tutto Aria scusa il ritardo"
+        },
+        {
+          "date": "mercoledì",
+          "time": "0:19",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "21:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "21:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "mercoledì",
+          "time": "21:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 54
+    },
+    {
+      "contact_name": "Ciao Caterina buonasera sono Aria di Dancefiit",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "PRENOTATA PROVA"
+      ],
+      "message_count_loaded": 7,
+      "messages": [
+        {
+          "date": null,
+          "time": "20:05",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Sticker]"
+        },
+        {
+          "date": null,
+          "time": "20:06",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ecco questo è il nostro palinsesto completo di orari...."
+        },
+        {
+          "date": null,
+          "time": "20:08",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Questi invece sono i nostri corsi relativi alla sede di Arbizzano"
+        },
+        {
+          "date": null,
+          "time": "20:13",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Puoi fare la prima lezione con prenotazione per assicurarci di avere disponibilità, al contributo di 15€, poi dopo la lezione ti spiegherò tutte le modalità per proseguire, prima vieni a provare così ci conosciamo e vedi come ti trovi…\nSe per caso vuoi portare anche un’amica fammi sapere\nTi tengo il posto allora per Venerdi 11 alle 18:30?"
+        },
+        {
+          "date": null,
+          "time": "21:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie, ciao a venerdì 11"
+        },
+        {
+          "date": null,
+          "time": "21:33",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ottimo Caterina\nSe hai qualsiasi domanda sono qui\nE per ottimizzare i tempi di tutte ti invio qui sotto il link per garantire il tuo posto alla lezione DANCEFIIT ti chiedo di farlo prima possibile e confermare così il tuo posto (ci sono gli ultimissimi posti e abbiamo molte richieste, questo ci aiuta ad organizzare al meglio le presenze e raggiunto il numero massimo questo corso a breve verrà chiuso)\nFammi sapere quando lo fai se puoi inviami lo screenshot così verifichiamo subito che tutto sia andato in porto correttamente e ti confermo il posto\nE ci vediamo a lezione con tanto piacere non vediamo l'ora di conoscerti\nhttps://buy.stripe.com/4gM3cveZvgri3cn5ou4gg1e"
+        },
+        {
+          "date": null,
+          "time": "21:33",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 55
+    },
+    {
+      "contact_name": "Maria Ordinario",
+      "subtitle": "ultimo accesso oggi alle 09:02",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 9,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:07",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Maria\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "martedì",
+          "time": "10:07",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "10:07",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "martedì",
+          "time": "10:07",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Maria.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "martedì",
+          "time": "10:08",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "10:14",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Aria vivo a Sona, ho 58 anni, mediamente attiva e allenata, essenzialmente camminata veloce. Diversi sport negli anni, mai danza."
+        },
+        {
+          "date": "martedì",
+          "time": "10:53",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie Maria per aver condiviso queste informazioni importanti"
+        },
+        {
+          "date": "martedì",
+          "time": "10:53",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "E cosa cerchi in questo momento? Che tipo di risultato vorresti per te?"
+        },
+        {
+          "date": "martedì",
+          "time": "11:28",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Bussolengo solo orari che vedo? Quale costo?"
+        }
+      ],
+      "index": 56
+    },
+    {
+      "contact_name": "Manuela Maccan",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 8,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:09",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "10:10",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "martedì",
+          "time": "10:10",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Manuela.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "martedì",
+          "time": "10:10",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "11:18",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao grazie x l'invito ma a breve vado via x 2 mesi ci sentiamo a febbraio"
+        },
+        {
+          "date": "martedì",
+          "time": "11:19",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ho 63 anni non mi sono allenata sono pigra e abito a san Floriano"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:35",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Mi dispiace che al momento tu non riesca ad organizzarti per quest'anno, ma ci tengo davvero a restare in contatto con te\nNel frattempo, se ti fa piacere restare aggiornata su tutte le novità DanceFiit®, nuovi corsi, orari, eventi e contenuti, ti invito a seguirmi anche sul mio profilo personale Instagram.\nTi basta cliccare qui  instagram.com/ariabicego\nVieni a sbirciare, troverai anche foto, video, momenti delle lezioni e tanta energia nostra\nCosì appena parte qualcosa di più comodo per te, rimani aggiornata subito!\nPoi ci sentiamo a febbraio che non vediamo l'ora di farti provare DanceFiit®"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sicuramente devo uscire da questo circolo di stare in casa"
+        }
+      ],
+      "index": 57
+    },
+    {
+      "contact_name": "Rossella Natale",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 26,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "19:21",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "19:21",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "1:18",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "09:29",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "09:30",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nCosì non paghi questi 20€ della lezione singola... e Cominciamo"
+        },
+        {
+          "date": "mercoledì",
+          "time": "09:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ti mando il link allora?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ok"
+        },
+        {
+          "date": "mercoledì",
+          "time": "16:59",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ok Rossella  Ecco qui ti invio il link di iscrizione annuale di 50€ che sarà valido per partecipare in qualsiasi delle nostre sedi DanceFiit per un anno:\nhttps://buy.stripe.com/28E00jcRn5MEbIT2ci4gg1P"
+        },
+        {
+          "date": "mercoledì",
+          "time": "16:59",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "E questo invece è il link per venire a DANCEFIIT con la formula abbonamento mensile (con 4 lezioni al mese)\nFammi sapere quando hai fatto così verifichiamo che tutto sia andato in porto correttamente…\nE ci vediamo a lezione con tanto piacere e voglia di riattivarci!\nQuesto è il Link :\nhttps://buy.stripe.com/8x26oHg3zeja8wH9EK4gg1O"
+        },
+        {
+          "date": "mercoledì",
+          "time": "4:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:04",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:04",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nImportante questa cosa... é tutto chiaro Rossella?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:53",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Si ma se poi decido di cambiare tipologia la tipologia di abbonamento e fare per esempio  da febbraio quello di 10 ingressi?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:53",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Come funziona in questo caso?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "1:46",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:18",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "0:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:19",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "2:16",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "mercoledì",
+          "time": "19:08",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nOkkei tranquilla"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Importante confrontarsi per trovare la soluzione migliore"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:26",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "2:12",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:29",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:31",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Transcrever\nOk cara ecco le coordinate per iscriverti a DanceFiit con bonifico…\nCOORDINATE BANCARIE\nIT60O0306959311100000012090\nIntestato a: CORELIFE SRL\nCausale:  Nome Cognome - DANCEFIIT Iscrizione annuale + 1mese - 4ingressi\nMi raccomando è importante che DANCEFIIT e tutta la causale sia scritta correttamente così come te l’ho scritta io grazie\nFammi sapere quando hai fatto così avviso l’amministrazione e verifichiamo subito che tutto sia ok\nE ci vediamo a lezione con tanto piacere e voglia di riattivarci!"
+        }
+      ],
+      "index": 58
+    },
+    {
+      "contact_name": "Larisa Vartic",
+      "subtitle": "ultimo accesso oggi alle 07:53",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT",
+        "Arbizzano"
+      ],
+      "message_count_loaded": 12,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:25",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:26",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Larisa.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:26",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "08:20",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao"
+        },
+        {
+          "date": "martedì",
+          "time": "08:21",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "56 ani"
+        },
+        {
+          "date": "martedì",
+          "time": "08:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "È da un po che non mi muovo regolarmente"
+        },
+        {
+          "date": "martedì",
+          "time": "08:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Non ho fatto danza"
+        },
+        {
+          "date": "martedì",
+          "time": "08:23",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sono a Parona"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:24",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Perfetto Larisa, grazie delle informazioni preziose per conoscerti meglio... Noi con DanceFiit® ci tonifichiamo ci rassodiamo ballando con tanto divertimento... e femminilità!!\nGuardando le informazioni che ti ho inviato, qual'è la sede, il giorno e l'orario a te più comodo nel quale saresti disponibile per venire a fare una lezione?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:26",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao,Arbizzano,venerdi 17.30"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:28",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Super Larisa!\nPuoi fare la prima lezione al contributo di 15€, poi dopo la lezione ti spiegherò tutte le modalità per proseguire, prima vieni a provare così ci conosciamo e vedi come ti trovi…\nSe per caso vuoi portare anche un’amica fammi sapere\nPrenotazione obbligatoria per garantire la tua presenza...\nVuoi confermare il tuo posto per Arbizzano questo venerdi 04 novembre alle ore 17.30?"
+        }
+      ],
+      "index": 59
+    },
+    {
+      "contact_name": "Sanda Maria",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 7,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:16",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Sanda\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:17",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:17",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:17",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Sanda.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:17",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "20:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao. Ho scritto con la speranza che avete qualche sede tipo Villafranca.\nLe vostre x me sono lontane"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:23",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Mi dispiace che al momento tu non riesca ad organizzarti, ma ci tengo davvero a restare in contatto con te\nNel frattempo, se ti fa piacere restare aggiornata su tutte le novità DanceFiit®, nuovi corsi, orari, eventi e contenuti, ti invito a seguirmi anche sul mio profilo personale Instagram.\nTi basta cliccare qui  instagram.com/ariabicego\nVieni a sbirciare, troverai anche foto, video, momenti delle lezioni e tanta energia nostra\nCosì appena parte qualcosa di più comodo per te, rimani aggiornata subito!"
+        }
+      ],
+      "index": 60
+    },
+    {
+      "contact_name": "Elena WhatsApp",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 8,
+      "messages": [
+        {
+          "date": "27/11/2026",
+          "time": "18:14",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "27/11/2026",
+          "time": "18:14",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "27/11/2026",
+          "time": "18:15",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 4 domande velocissime.…\nCome ti cchiami?\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "27/11/2026",
+          "time": "18:15",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:17",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao, come stai?\nti scrivo solo per sapere se sei riuscita a leggere il mio messaggio e vedere le info su DanceFiit®\nMi farebbe piacere capire se può essere il momento giusto per te e consigliarti la sede/orario più comodo in base alle tue esigenze.\nQuando riesci, rispondimi pure che ti aiuto io a capire la soluzione migliore\nGrazie."
+        },
+        {
+          "date": "lunedì",
+          "time": "19:46",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciaooo,momentaneamente sono all estero  torno domenica e guardo con calma"
+        },
+        {
+          "date": "lunedì",
+          "time": "20:23",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Certo, come ti chiami?\nte lo chiedo perchè non ho il nome..\nModificato19:51\nMi chiamo Elena"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:21",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Elena Buonasera, super, ci sentiamo prossima settimana, buona serata"
+        }
+      ],
+      "index": 61
+    },
+    {
+      "contact_name": "Katia Coato",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 6,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:10",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Katia\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:10",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:10",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:10",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Katia.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:10",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "20:14",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Buonasera, ciao. Abito a Sant’Ambrogio di Valpolicella, ho 52 anni e fino a sei mesi fa, mi allenavo in palestra. Pesi e ginnastica a corpo libero. Ma la palestra mi annoia. Volevo provare a fare qualcosa di più attivo. Forse sono vecchia per questa attività!?"
+        }
+      ],
+      "index": 62
+    },
+    {
+      "contact_name": "Viviana Cavaliere",
+      "subtitle": "ultimo accesso oggi alle 08:51",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 8,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:47",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Viviana\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:47",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie del tuo messaggio. Al momento non siamo disponibili ma risponderemo appena possibile."
+        },
+        {
+          "date": "lunedì",
+          "time": "19:47",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Viviana.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "20:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Salve ti ringrazio per il calendario....finisco tardi con il lavoro sono nella zona di Borgo Venezia, grazie comunque."
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:16",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Perfetto Viviana, grazie delle informazioni preziose per conoscerti meglio... Noi con DanceFiit® ci tonifichiamo ci rassodiamo ballando con tanto divertimento... e femminilità!!\nGuardando le informazioni che ti ho inviato, qual'è la sede, il giorno e l'orario a te più comodo nel quale saresti disponibile per venire a fare una lezione?"
+        }
+      ],
+      "index": 63
+    },
+    {
+      "contact_name": "Laura Vincenza",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 7,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:50",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Laura\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:50",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:51",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:51",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Laura.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:51",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:54",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ho 49 anni. In passato ho fatto attività e il fine settimana ballo in disco."
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:15",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Laura buonasera, perfetto grazie delle informazioni preziose per conoscerti meglio... Noi con DanceFiit® ci tonifichiamo ci rassodiamo ballando con tanto divertimento... e femminilità!!\nGuardando le informazioni che ti ho inviato, qual'è la sede, il giorno e l'orario a te più comodo nel quale saresti disponibile per venire a fare una lezione?"
+        }
+      ],
+      "index": 64
+    },
+    {
+      "contact_name": "Lina Instagram",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 8,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:34",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Lina\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:34",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:34",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Lina.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:35",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:35",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:48",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ho 51 anni\nNon sono allenata\nPartirei dalla base zono borgo Trento"
+        },
+        {
+          "date": "mercoledì",
+          "time": "20:14",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Perfetto Lina, grazie delle informazioni preziose per conoscerti meglio... Noi con DanceFiit® ci tonifichiamo ci rassodiamo ballando con tanto divertimento... e femminilità!!\nGuardando le informazioni che ti ho inviato, qual'è il giorno e l'orario a te più comodo nel quale saresti disponibile per venire a fare una lezione?"
+        }
+      ],
+      "index": 65
+    },
+    {
+      "contact_name": "Daniela Zandonà",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 8,
+      "messages": [
+        {
+          "date": "lunedì",
+          "time": "19:26",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ciao Daniela\nsono Aria di DanceFiit®\nVolevo ringraziarti di aver lasciato il tuo contatto e per praticità ti invio le info anche qui..\nVolevo chiederti se sei riuscita a vedere il video di presentazione DanceFiit® e conoscerti meglio per capire che cosa stai cercando…"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:26",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:27",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco i nostri aggiornati!\nDanceFiit ti aspetta in 4 sedi a Verona\nBussolengo\nB.go Trento\nS. Michele Extra\nArbizzano\nTi ho mandato qui sopra la foto con il Calendario Lezioni!\nI posti a lezione sono limitati quindi puoi partecipare alla prima lezione solo su prenotazione per avere la conferma della prima data disponibile\nScrivimi qui su Whatsapp\nSeguici su Instagram cliccando su questo link  Instagram.com/Dancefiit_ per vedere i video e restare aggiornata sulle novità!\nPS: Porta un’amica con te per vivere insieme l’esperienza DANCEFIIT\nForza, energia e femminilità in ogni passo, al massimo divertimento! Let’s Gooo"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:27",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti faccio solo 3 domande velocissime Daniela.…\nPosso chiederti più o meno che età hai?\nE nell' ultimo anno ti sei allenata con continuità o è da un po’ che non ti muovi regolarmente?\nIn che zona abiti?\nE in passato che tipo di fitness, sport, o danza hai fatto?"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Aria si ho Vistola presentazione\nSarei interessata per San Michele\nHo 51 anni\nAbito a San Martino Buon Albergo e l' allenamento non so neanche cosa sia"
+        },
+        {
+          "date": "lunedì",
+          "time": "19:47",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Questo messaggio è stato eliminato."
+        },
+        {
+          "date": "lunedì",
+          "time": "19:48",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sono una persona che non gode di ottima salute cerco un corso dove tenermi in movimento"
+        }
+      ],
+      "index": 66
+    },
+    {
+      "contact_name": "Elisabetta Montolli",
+      "subtitle": "ultimo accesso ieri alle 21:37",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA NEOS"
+      ],
+      "message_count_loaded": 13,
+      "messages": [
+        {
+          "date": "mercoledì",
+          "time": "18:32",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "DANCEFIIT®\nInvito alla chat di gruppo\nhttps://chat.whatsapp.com/JphnSpxHDcXCYADLzz7KaK?mode=wwc\nSuper Nicoletta\nSono molto contenta di averti con noi!\nQuesto è il nostro gruppo ufficiale Dancefiit\nPer rimanere aggiornata in modo diretto sulle lezioni e restare in contatto da lì\n‎È molto importante che tu ci sia\n(PS: se sei nel gruppo “Info” esci pure!)\nhttps://chat.whatsapp.com/JphnSpxHDcXCYADLzz7KaK?mode=wwc\nClicca qui e ci vediamo di là"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:33",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Visualizza gruppo\nTi mando questo passaggio importante, per gestire le tue lezioni dall'*App DanceFiit®*\nScaricala sul tuo telefono da uno di questi link:\n*IPHONE – App Store*\napps.apple.com/it/app/dancefiit-tonica-e-femminile/id6807817520\n*ANDROID – Google Play*\nplay.google.com/store/apps/details?id=com.shaggyowl.corelife\nUna volta scaricata, segui questi semplici passaggi\nAccedi al tuo account che ti abbiamo già creato utilizzando *la stessa email che hai utilizzato per l’iscrizione/pagamento*. È importante perché così possiamo riconoscerti e abilitare correttamente il tuo accesso.\nLa tua password è:  Nicoletta1\nAppena entri, come PRIMA COSA vai nella sezione *“Multimedia”*\nTroverai un breve video che ti spiega passo passo *come prenotare le tue le… Leggi di più"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "All’interno dell’App troverai inoltre *il tuo abbonamento/tessera già attivo*, così potrai gestire tutto in modo semplice e veloce\nE ti aspettiamo alla prossima lezione per allenarci scatenarci insieme!"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Scusa ma io non sono Nicoletta"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:34",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Sono Elisabetta"
+        },
+        {
+          "date": "mercoledì",
+          "time": "2:37",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "0:19",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:37",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:37",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nPorta pazienza cara"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:38",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "La password é Elisabetta1"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:38",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:39",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 67
+    },
+    {
+      "contact_name": "Veronica Baietta DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA ARBIZZANO",
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 24,
+      "messages": [
+        {
+          "date": "18/11/2026",
+          "time": "20:15",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "18/11/2026",
+          "time": "20:15",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "23/11/2026",
+          "time": "17:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao aria scusa se ti scrivo solo ora allora io ho pensato che farei una cosa così per il mese di dicembre fare le 4 lezioni perché potrò venire sono per quelle 4 lezioni perché poi per me e un mese un po' ostico al lavoro per poi iniziare l'anno nuovo magari facendo la fidelity se per te va bene però se per te non e un problema io farei il pagamento delle 4 lezioni al primo di dicembre ok fammi sapere e grazie mille"
+        },
+        {
+          "date": "24/11/2026",
+          "time": "1:49",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "24/11/2026",
+          "time": "11:55",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "24/11/2026",
+          "time": "1:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "24/11/2026",
+          "time": "12:01",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "24/11/2026",
+          "time": "12:01",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "24/11/2026",
+          "time": "12:01",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "1:29",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "26/11/2026",
+          "time": "08:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "domenica",
+          "time": "3:16",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "domenica",
+          "time": "11:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "domenica",
+          "time": "2:53",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "domenica",
+          "time": "11:03",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "domenica",
+          "time": "11:04",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ecco Veronica qui ti invio il link di iscrizione annuale di 50€ che sarà valido per partecipare in qualsiasi delle nostre sedi DanceFiit per un anno:\nhttps://buy.stripe.com/28E00jcRn5MEbIT2ci4gg1P"
+        },
+        {
+          "date": "domenica",
+          "time": "11:04",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Poi dimmi tu per il 1º mese se vuoi fare una volta o 2 a settimana..."
+        },
+        {
+          "date": "domenica",
+          "time": "11:04",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "0:56",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "14:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "14:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nBuongiorno Veronica\nAllora stasera ci sei?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao aria scusami pensavo di averti scritto non riesco perché mi anno cambiato i turni lunedì"
+        },
+        {
+          "date": "mercoledì",
+          "time": "17:44",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ti scrivo appena ho un po' di più tempo grazie e"
+        },
+        {
+          "date": "mercoledì",
+          "time": "18:20",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ok cara tranquilla ci aggiorniamo quando puoi"
+        }
+      ],
+      "index": 68
+    },
+    {
+      "contact_name": "Valentina Marcianó DANCEFIIT MOVIE",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 12,
+      "messages": [
+        {
+          "date": "mercoledì",
+          "time": "13:38",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:38",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Intanto Vale ecco le coordinate per iscriverti a DanceFiit con bonifico…\nCOORDINATE BANCARIE\nIT6000306959311100000012090\nIntestato a: CORELIFE SRL\nCausale:  Nome cognome - DANCEFIIT Fidelity40 prima rata\nImporto: 183,34€\nMi raccomando è importante che DANCEFIIT e tutta la causale sia scritta correttamente così come te l’ho scritta io grazie\nFammi sapere quando hai fatto così avviso l’amministrazione e verifichiamo subito che tutto sia ok\nE ci vediamo a lezione con tanto piacere e voglia di riattivarci!\nModificato13:38\nSi infatti, non so ancora se il 14 ci sarò perché torno dalla Toscana, ma al limite una delle due la pago cash se si può e poi l'abbonamento lo faccio partire da gennaio"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:39",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Valentina Marcianó DANCEFIIT MOVIE\nSi infatti, non so ancora se il 14 ci sarò perché torno dalla Toscana, ma al limite una delle due la pago cash se si può e poi l'abbonamento lo faccio partire da gennaio\nSi dai ottimo"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:39",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "La singola lezione solitamente sono 20, ma se tu hai un abbonamento attivo la lezione in più sono 15."
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Quindi facciamo così tu attiva già il fedelity e poi? Quella lezione che rimane fuori di dicembre facciamo in caso extra a 15"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:41",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "L'importo esatto per suddividere il fidelity40 in 3 rate è di 183,34.\nModificato13:42\nGrazie mille Aria! Te l'ho già detto 1000 volte e sarò ripetitiva, ma la tua ora di lezione mi fa proprio iniziare bene la settimana"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:59",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazie di avermelo detto 1000 volte"
+        },
+        {
+          "date": "mercoledì",
+          "time": "16:09",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        }
+      ],
+      "index": 69
+    },
+    {
+      "contact_name": "Nicoletta Instagram",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "INTERESSATA PROVA DANCEFIIT"
+      ],
+      "message_count_loaded": 16,
+      "messages": [
+        {
+          "date": "martedì",
+          "time": "10:25",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "1:18",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "10:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "martedì",
+          "time": "10:36",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        },
+        {
+          "date": "martedì",
+          "time": "10:37",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "E infine il nostro sito\nwww.dancefiit.com"
+        },
+        {
+          "date": "martedì",
+          "time": "10:40",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Grazieeeeee!"
+        },
+        {
+          "date": "martedì",
+          "time": "10:52",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "martedì",
+          "time": "16:38",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Inoltrato\nPDF\n64D4B2B2-ABDA-45B8-B0D8-0A4B93B3DA6E.pdf\n1 pagina•PDF•108 kB"
+        },
+        {
+          "date": "martedì",
+          "time": "16:39",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Contabile bonifico! Grazie\nMercoledì 9/12 alle ore 19,45 - Arbizzano “open”"
+        },
+        {
+          "date": "mercoledì",
+          "time": "12:04",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao! Hai verificato bonifico? Grazie"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:50",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ciao Nicoletta buongiorno"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:50",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Il bonifico è già arrivato oggi, quindi volevo chiederti di confermo per mercoledì 9 oppure ti piacerebbe l'idea di venire stasera?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:50",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "13:52",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Mi serve chiederti per cortesia questi dati per la fattura:\nNome e Cognome\nIndirizzo\nCap\nProvincia\nCodice Fiscale\nEmail\n⁠Cellulare"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:49",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Benissimo mercoledì 9! Grazie"
+        },
+        {
+          "date": "mercoledì",
+          "time": "16:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Ottimo Nicoletta"
+        }
+      ],
+      "index": 70
+    },
+    {
+      "contact_name": "Irene Aprili DANCEFIIT",
+      "subtitle": "ultimo accesso oggi alle 08:41",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 13,
+      "messages": [
+        {
+          "date": "mercoledì",
+          "time": "14:34",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "DANCEFIIT®\nInvito alla chat di gruppo\nhttps://chat.whatsapp.com/JphnSpxHDcXCYADLzz7KaK?mode=wwc\nSuper Irene\nSono molto contenta di averti con noi!\nQuesto è il nostro gruppo ufficiale Dancefiit\nPer rimanere aggiornata in modo diretto sulle lezioni e restare in contatto da lì\n‎È molto importante che tu ci sia\n(PS: se sei nel gruppo “Info” esci pure!)\nhttps://chat.whatsapp.com/JphnSpxHDcXCYADLzz7KaK?mode=wwc\nClicca qui e ci vediamo di là"
+        },
+        {
+          "date": "mercoledì",
+          "time": "14:37",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Visualizza gruppo\nProcedo a tenerti il posto per tutti i lunedì alle 18:15 giusto?\nMentre il venerdì te lo lascierei libero cosi vedi tu quando riesci a venire ti prenoti in autonomia, ti va bene Irene?"
+        },
+        {
+          "date": "mercoledì",
+          "time": "14:43",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Perfetto..il 7 non ci sarò ma poi mi organizzo per esserci con costanza"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:23",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Scusami..l'app?\nModificato14:43\nOK Irene allora, per semplificarti le operazioni da fare, io con un click ti riservo il posto per tutti i lunedì e a borgo trento alle 18:15 ma poi tu potrai modificare secondo le tue necessità."
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:23",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Mentre il venerdì non ti faccio nessuna prenotazione e vedrai tu quando vuoi aggiungerti Alla lezione puoi farlo..."
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:24",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Ti mando questo passaggio importante, per gestire le tue lezioni dall'*App DanceFiit®*\nScaricala sul tuo telefono da uno di questi link:\n*IPHONE – App Store*\napps.apple.com/it/app/dancefiit-tonica-e-femminile/id6807817520\n*ANDROID – Google Play*\nplay.google.com/store/apps/details?id=com.shaggyowl.corelife\nUna volta scaricata, segui questi semplici passaggi\nAccedi al tuo account che ti abbiamo già creato utilizzando *la stessa email che hai utilizzato per l’iscrizione/pagamento*. È importante perché così possiamo riconoscerti e abilitare correttamente il tuo accesso.\nLa tua password è:  Irene1\nAppena entri, come PRIMA COSA vai nella sezione *“Multimedia”*\nTroverai un breve video che ti spiega passo passo *come prenotare le tue lezion… Leggi di più"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:28",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Tu\nOK Irene allora, per semplificarti le operazioni da fare, io con un click ti riservo il posto per tutti i lunedì e a borgo trento alle 18:15 ma poi tu potrai modificare secondo le tue necessità.\nOttimo, grazie"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:28",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Tu\nMentre il venerdì non ti faccio nessuna prenotazione e vedrai tu quando vuoi aggiungerti Alla lezione puoi farlo...\nPerfetto, grazie mille"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:56",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "All’interno dell’App troverai inoltre *il tuo abbonamento/tessera già attivo*, così potrai gestire tutto in modo semplice e veloce\nE ti aspettiamo alla prossima lezione per allenarci scatenarci insieme!"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:56",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "1:27",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Media o sticker]"
+        },
+        {
+          "date": "mercoledì",
+          "time": "15:58",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1×"
+        },
+        {
+          "date": "mercoledì",
+          "time": "16:00",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever"
+        }
+      ],
+      "index": 71
+    },
+    {
+      "contact_name": "‎Aria Bicego Privato",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [],
+      "message_count_loaded": 14,
+      "messages": [
+        {
+          "date": "22/10/2026",
+          "time": "20:38",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "clicca qui per info contatto\nInoltrato\n1×"
+        },
+        {
+          "date": "28/10/2026",
+          "time": "11:52",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Transcrever\nil Messaggio è fatto nel gruppo di lavoro"
+        },
+        {
+          "date": "29/10/2026",
+          "time": "12:05",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Prima Assicurazioni S.p.A."
+        },
+        {
+          "date": "29/10/2026",
+          "time": "12:06",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "IT71B0306901629100000019394"
+        },
+        {
+          "date": "29/10/2026",
+          "time": "12:06",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "1036,68"
+        },
+        {
+          "date": "29/10/2026",
+          "time": "12:06",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "PR369272780 - GV665DA"
+        },
+        {
+          "date": "02/11/2026",
+          "time": "16:50",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Non riesco a mandarti un vocale adesso… Comunque volevo suggerirti Vane, ti andrebbe di fare il fidelity?\nPiù che altro, perché vedo che Dancefiit ti piace e penso che tu abbia intenzione di proseguire e in questo modo, oltre a garantirti il posto per un anno hai la piattaforma con tutti i nostri video in regalo!\nCosì puoi anche riguardarteli e anche ballare un po’ da casa, anche con la tua bimba… Potrebbe essere una bella cosa per te!"
+        },
+        {
+          "date": "02/11/2026",
+          "time": "16:52",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Sono 550€ e dura un anno, ma puoi farlo anche in 3 oppure 4 rate senza interessi ad esempio quattro rate da 137,50… e poi sei a posto tutto l’anno con la piattaforma in regalo così puoi continuare a ballare con noi anche d’estate…o nella pausa natalizia … la mia è solo un’idea… Tu che ne dici?"
+        },
+        {
+          "date": "05/11/2026",
+          "time": "12:23",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "Aria Bicego | Dance Fitness Coach e Nutrizione Femminile su Instagram : \"Splendi, donna. È il tuo momento.\nEsprimi la tua forza, la tua vitalità, la tua femminilità…\nsenza giudizio, senza paura, senza dover dimostrare niente a nessuno\nQuesto è DanceFiit.\nUn’ora tutta per noi.\nPer muoverci, sostenerci, spronarci e tirare fuori il meglio\nSiete donne fantastiche, uniche e incredibili…\ngrazie per l’energia che portate ogni volta\nSe stai guardando questo video e ancora non ci conosci…\nforse è il momento giusto\nSeguici su @dancefiit_ e scrivi “DANCE” per ricevere tutte le info\nDì addio agli allenamenti lunghi e noiosi…\npreparati a tonificarti con sorriso e divertimento\nTi aspettiamo in sala…\nVAMOSSS\n#dancefiit #donne #dance #fitandfun\"\nwww.instagram.com\nhttps://www.instagram.com/reel/DWL8G6BCHF8/?srtk=ZWhqYXp2anRvMjhq"
+        },
+        {
+          "date": "17/11/2026",
+          "time": "18:16",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Testimonianza di Patrizia\nPatrizia, 68 anni, ci racconta come ha conosciuto Aria e Corelife, ...\nyoutube.com\nhttps://youtu.be/Z5QdK0cRUHo?si=we5Kbif0lqoO8gDq"
+        },
+        {
+          "date": "19/11/2026",
+          "time": "20:30",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "DanceFiit®  su Instagram : \"L’avete provato questo balletto?\nPronte per il World Cup 2926️\nWe love @shakira DaiDai!!!\nAspettiamo i vostri video\n#worldcup2026 #daidai #dancefiit #dancetrend\"\nwww.instagram.com\nhttps://www.instagram.com/reel/DaGM_F1tZoD/?bqrl=MXV0aXZzOHFsazdiOA=="
+        },
+        {
+          "date": "mercoledì",
+          "time": "14:30",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "IT60O0306959311100000012090"
+        },
+        {
+          "date": "mercoledì",
+          "time": "14:31",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Inoltrato\nPDF\nRicevuta_Bonifico_SEPA_02122026.pdf\n1 pagina•PDF•65 kB"
+        },
+        {
+          "date": "mercoledì",
+          "time": "14:32",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "Inoltrato\nPDF\nRicevuta_Bonifico_SEPA_02122026.pdf\n1 pagina•PDF•65 kB"
+        }
+      ],
+      "index": 72
+    },
+    {
+      "contact_name": "Alessia Begalli",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA B.T"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "mercoledì",
+          "time": "14:22",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Sticker]"
+        }
+      ],
+      "index": 73
+    },
+    {
+      "contact_name": "Francesca Canova",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "FATTA PROVA",
+        "ISCRITTA BUSS"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "mercoledì",
+          "time": "13:18",
+          "role": "assistant",
+          "sender": "Aria / Business",
+          "content": "TESSERA x10 LEZIONI 150€ (validità 5 mesi dall’attivazione)\nPuoi pagare da questo link qui sotto e poi quando hai fatto avvisami inviandomi anche lo screenshot se puoi così te la preparo per consegnartela quando ci vediamo\nhttps://buy.stripe.com/00w00jg3zfne7sD04a4gg14"
+        }
+      ],
+      "index": 74
+    },
+    {
+      "contact_name": "Lilia Buga DANCEFIIT",
+      "subtitle": "",
+      "chat_type": "individual",
+      "labels": [
+        "ISCRITTA NEOS"
+      ],
+      "message_count_loaded": 1,
+      "messages": [
+        {
+          "date": "mercoledì",
+          "time": "09:41",
+          "role": "user",
+          "sender": "Contatto",
+          "content": "[Sticker]"
+        }
+      ],
+      "index": 75
     }
   ]
 }
